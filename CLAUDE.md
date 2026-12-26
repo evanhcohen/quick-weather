@@ -31,7 +31,7 @@ no framework, no build step, no dependencies.
 
 ## Progress
 - [x] Project setup
-- [ ] Forecast data
+- [x] Forecast data (`forecast.js`, tested against a saved response)
 - [ ] Page layout
 - [ ] Home Screen and offline support
 - [ ] Published on GitHub Pages
