@@ -33,5 +33,10 @@ no framework, no build step, no dependencies.
 - [x] Project setup
 - [x] Forecast data (`forecast.js`, tested against a saved response)
 - [x] Page layout (`index.html`, `style.css`, `app.js`)
-- [ ] Home Screen and offline support
-- [ ] Published on GitHub Pages
+- [x] Home Screen and offline support (`manifest.webmanifest`, `sw.js`, `icons/`)
+- [x] Published on GitHub Pages
+
+## Notes
+- `sw.js` serves the saved copy first, so a change appears the second time the app is opened.
+- New page files must be added to `FILES` in `sw.js`.
+- The last forecast is kept in localStorage; a failed refresh shows it and says so.

@@ -141,3 +141,5 @@ document.addEventListener('visibilitychange', () => {
   }
 });
 window.addEventListener('online', refresh);
+
+navigator.serviceWorker?.register('sw.js').catch((error) => console.warn(error));
