@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fffff8">
+<title>Weather</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+  <h1 id="date">Weather</h1>
+  <p class="note">Scarsdale 10583</p>
+
+  <table id="hours">
+    <thead>
+      <tr><th scope="col"><span class="sr-only">Time</span></th><th scope="col">actual</th><th scope="col">feels like</th><th scope="col">precip.</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <table id="days">
+    <colgroup><col class="day"><col><col class="chance"></colgroup>
+    <thead>
+      <tr><th scope="colgroup" colspan="2">Next three days, low to high</th><th scope="col">precip.</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <p class="note" id="status" role="status">Loading forecast…</p>
+</main>
+</body>
+</html>
